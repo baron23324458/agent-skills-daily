@@ -1,87 +1,78 @@
 <div align="center">
 
-# 🧠 Agent Skills Daily
+# 🔎 Evidence-First Research
 
-### One new, practical skill for AI agents — every single day.
+### An AI agent skill for answering from verified sources — not from memory.
 
-[![Skills](https://img.shields.io/badge/skills-1-blueviolet?style=for-the-badge)](skills/)
-[![Daily Updates](https://img.shields.io/badge/updates-daily-success?style=for-the-badge)](https://github.com/baron23324458/agent-skills-daily/commits/main)
+[![Agent Skill](https://img.shields.io/badge/agent_skill-001-blueviolet?style=for-the-badge)](skills/001-evidence-first-research/SKILL.md)
+[![Category](https://img.shields.io/badge/category-research-success?style=for-the-badge)](#what-this-skill-does)
+[![Series](https://img.shields.io/badge/series-1_repo_1_skill-orange?style=for-the-badge)](#the-daily-series)
 [![Last Commit](https://img.shields.io/github/last-commit/baron23324458/agent-skills-daily?style=for-the-badge&color=orange)](https://github.com/baron23324458/agent-skills-daily/commits/main)
 [![Stars](https://img.shields.io/github/stars/baron23324458/agent-skills-daily?style=for-the-badge&color=yellow)](https://github.com/baron23324458/agent-skills-daily/stargazers)
 [![Forks](https://img.shields.io/github/forks/baron23324458/agent-skills-daily?style=for-the-badge&color=teal)](https://github.com/baron23324458/agent-skills-daily/forks)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge)](CONTRIBUTING.md)
-[![No Duplicates](https://img.shields.io/badge/duplicates-never-red?style=for-the-badge)](catalog.json)
 
 </div>
 
 ---
 
-## ✨ What is this?
+## ✨ What This Skill Does
 
-**Agent Skills Daily** is a growing library of reusable *skills* for AI agents.
-Each skill is a self-contained playbook — when to use it, the exact workflow,
-guardrails, examples, and a final quality checklist — written so any capable
-agent can pick it up and execute it reliably.
+Agents fail research tasks in a predictable way: they answer from training
+memory, dress it up with confident formatting, and never check whether the
+fact is still true.
 
-A **new skill is added every day**. No duplicates, ever: every skill is
-registered in [`catalog.json`](catalog.json) and checked against the full
-catalog before it is published.
+**Evidence-First Research** inverts that. Every load-bearing claim gets a
+source, every source gets a freshness check, and uncertainty is reported as
+uncertainty — never smoothed over.
 
-## 📚 Skill Catalog
+Use it when the answer depends on facts that change (prices, schedules,
+availability, versions, statistics), when the user is about to act on the
+answer, or whenever being wrong would cost money, time, or credibility.
 
-| # | Skill | Category | Added | What it does |
-|---|-------|----------|-------|--------------|
-| 001 | [Evidence-First Research](skills/001-evidence-first-research/SKILL.md) | Research | 2026-12-22 | Answer questions from verified sources, not vibes — claim-by-claim evidence, freshness checks, and honest uncertainty. |
+## 🚀 How to Use
 
-> 🔢 **Total skills: 1** · 🗓️ **Cadence: 1 new skill / day** · 🚫 **Duplicates: 0**
-
-## 🗂️ Repository Structure
-
-```text
-agent-skills-daily/
-├── README.md                  # You are here — badges, catalog, guide
-├── catalog.json               # Machine-readable registry (dedup source of truth)
-├── CONTRIBUTING.md            # How to propose a skill without duplicating one
-├── LICENSE                    # MIT
-├── templates/
-│   └── SKILL-TEMPLATE.md      # The template every new skill follows
-└── skills/
-    └── 001-evidence-first-research/
-        └── SKILL.md           # One folder per skill, numbered forever
-```
-
-## 🚀 How to Use a Skill
-
-1. Browse the catalog above and open a skill's `SKILL.md`.
-2. Drop the folder into your agent's skills directory, **or** paste the
+1. Open [`skills/001-evidence-first-research/SKILL.md`](skills/001-evidence-first-research/SKILL.md).
+2. Drop that folder into your agent's skills directory, **or** paste the
    `SKILL.md` contents into your agent's instructions/context.
-3. Trigger it with a matching request — each skill lists its own trigger
-   phrases in the frontmatter `description`.
+3. Ask a factual question — triggers include *"is it true that…"*,
+   *"what is the latest…"*, *"how much does X cost now"*, and *"check whether…"*.
 
-Each skill follows the same anatomy:
+## 🧭 The Workflow at a Glance
 
-- **Frontmatter** — `name` + a trigger-rich `description`
-- **When to use / when not to use**
-- **Workflow** — numbered, executable steps
-- **Guardrails** — the mistakes the skill exists to prevent
-- **Examples** — good vs. bad output
-- **Quality checklist** — verify before delivering
+1. **Extract** the load-bearing claims behind the question.
+2. **Rank** them by consequence — verify the expensive-to-be-wrong ones first.
+3. **Go to the primary source** — a search snippet is a lead, not proof.
+4. **Check freshness** — a page fetched today can hold last year's price.
+5. **Cross-check** anything surprising with an independent source.
+6. **Separate** verified facts, inferences, and unknowns in the answer.
+7. **State the conditions** — date, place, variant, and quantity checked.
 
-## 🧭 Categories in Rotation
+Full instructions, guardrails, examples, and the quality checklist live in
+[`SKILL.md`](skills/001-evidence-first-research/SKILL.md).
 
-Skills rotate across categories so the library stays broad, not repetitive:
+## 🗓️ The Daily Series
 
-`Research` · `Coding` · `Writing` · `Data` · `Productivity` · `Communication`
-· `Finance` · `Web` · `Automation` · `Creativity` · `Safety` · `Planning`
+This repository is **day 1** of a daily series by
+[@baron23324458](https://github.com/baron23324458):
+
+> **One new repository + one new agent skill, every day. No duplicates.**
+
+Each skill gets its own repository so it can be starred, forked, and used
+independently. [`catalog.json`](catalog.json) in this repo is the series
+registry — every daily skill and its repository is recorded there so no
+skill is ever repeated.
+
+| Day | Date | Skill | Repository |
+|-----|------|-------|------------|
+| 001 | 2026-12-22 | Evidence-First Research | This repo |
 
 ## 🤝 Contributing
 
-Suggestions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). The one
-hard rule: **check [`catalog.json`](catalog.json) first**. If a skill with the
-same purpose already exists, improve that one instead of adding a duplicate.
+Improvements to this skill are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 📜 License
 
-[MIT](LICENSE) — use these skills freely in your own agents and products.
+[MIT](LICENSE) — use this skill freely in your own agents and products.
 A ⭐ star is always appreciated!
