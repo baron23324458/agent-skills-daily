@@ -67,6 +67,7 @@ skill is ever repeated.
 | Day | Date | Skill | Repository |
 |-----|------|-------|------------|
 | 001 | 2026-12-22 | Evidence-First Research | This repo |
+| 002 | 2026-12-23 | Repro-First Debugging | [agent-skill-repro-first-debugging](https://github.com/baron23324458/agent-skill-repro-first-debugging) |
 
 ## 🤝 Contributing
 
