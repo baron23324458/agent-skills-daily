@@ -69,7 +69,7 @@ skill is ever repeated.
 | 001 | 2026-12-22 | Evidence-First Research | This repo |
 | 002 | 2026-12-23 | Repro-First Debugging | [agent-skill-repro-first-debugging](https://github.com/baron23324458/agent-skill-repro-first-debugging) |
 | 003 | 2026-12-24 | Audience-First Drafting | [agent-skill-audience-first-drafting](https://github.com/baron23324458/agent-skill-audience-first-drafting) |
-
+| 004 | 2026-12-27 | Schema-First Data Cleaning | [agent-skill-schema-first-data-cleaning](https://github.com/baron23324458/agent-skill-schema-first-data-cleaning) |
 
 ## 🤝 Contributing
 
@@ -79,3 +79,4 @@ Improvements to this skill are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md
 
 [MIT](LICENSE) — use this skill freely in your own agents and products.
 A ⭐ star is always appreciated!
+
