@@ -20,7 +20,16 @@
       "category": "Coding",
       "repository": "baron23324458/agent-skill-repro-first-debugging",
       "purpose": "Fix bugs by reproducing them on demand first, then proving the fix by re-running the same reproduction and neighboring tests."
+    },
+    {
+      "number": 3,
+      "date": "2026-12-24",
+      "slug": "audience-first-drafting",
+      "name": "Audience-First Drafting",
+      "category": "Writing",
+      "repository": "baron23324458/agent-skill-audience-first-drafting",
+      "purpose": "Draft messages, posts, and emails that start from what the reader needs, lead with one outcome, and end with exactly one next step."
     }
   ],
-  "total_skills": 2
+  "total_skills": 3
 }
