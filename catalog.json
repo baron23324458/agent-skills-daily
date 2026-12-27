@@ -29,7 +29,16 @@
       "category": "Writing",
       "repository": "baron23324458/agent-skill-audience-first-drafting",
       "purpose": "Draft messages, posts, and emails that start from what the reader needs, lead with one outcome, and end with exactly one next step."
+    },
+    {
+      "number": 4,
+      "date": "2026-12-27",
+      "slug": "schema-first-data-cleaning",
+      "name": "Schema-First Data Cleaning",
+      "category": "Data",
+      "repository": "baron23324458/agent-skill-schema-first-data-cleaning",
+      "purpose": "Clean messy tables by declaring the expected schema first, profiling what violates it, and applying logged, reversible fixes instead of silently coercing values."
     }
   ],
-  "total_skills": 3
+  "total_skills": 4
 }
