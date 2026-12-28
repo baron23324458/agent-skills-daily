@@ -1,7 +1,7 @@
 # Contributing
 
 This repository contains exactly **one** agent skill:
-**Evidence-First Research**. It is day 1 of a daily series —
+**Evidence-First Research**. It is part of a daily series —
 one new repository + one new skill every day, with no duplicates.
 The full series registry lives in [`catalog.json`](catalog.json).
 
