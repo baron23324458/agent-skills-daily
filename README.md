@@ -4,7 +4,7 @@
 
 ### An AI agent skill for answering from verified sources — not from memory.
 
-[![Agent Skill](https://img.shields.io/badge/agent_skill-001-blueviolet?style=for-the-badge)](skills/001-evidence-first-research/SKILL.md)
+[![Agent Skill](https://img.shields.io/badge/agent_skill-evidence_first_research-blueviolet?style=for-the-badge)](skills/evidence-first-research/SKILL.md)
 [![Category](https://img.shields.io/badge/category-research-success?style=for-the-badge)](#what-this-skill-does)
 [![Series](https://img.shields.io/badge/series-1_repo_1_skill-orange?style=for-the-badge)](#the-daily-series)
 [![Last Commit](https://img.shields.io/github/last-commit/baron23324458/agent-skills-daily?style=for-the-badge&color=orange)](https://github.com/baron23324458/agent-skills-daily/commits/main)
@@ -33,7 +33,7 @@ answer, or whenever being wrong would cost money, time, or credibility.
 
 ## 🚀 How to Use
 
-1. Open [`skills/001-evidence-first-research/SKILL.md`](skills/001-evidence-first-research/SKILL.md).
+1. Open [`skills/evidence-first-research/SKILL.md`](skills/evidence-first-research/SKILL.md).
 2. Drop that folder into your agent's skills directory, **or** paste the
    `SKILL.md` contents into your agent's instructions/context.
 3. Ask a factual question — triggers include *"is it true that…"*,
@@ -50,11 +50,11 @@ answer, or whenever being wrong would cost money, time, or credibility.
 7. **State the conditions** — date, place, variant, and quantity checked.
 
 Full instructions, guardrails, examples, and the quality checklist live in
-[`SKILL.md`](skills/001-evidence-first-research/SKILL.md).
+[`SKILL.md`](skills/evidence-first-research/SKILL.md).
 
 ## 🗓️ The Daily Series
 
-This repository is **day 1** of a daily series by
+This repository is part of a daily series by
 [@baron23324458](https://github.com/baron23324458):
 
 > **One new repository + one new agent skill, every day. No duplicates.**
@@ -64,12 +64,12 @@ independently. [`catalog.json`](catalog.json) in this repo is the series
 registry — every daily skill and its repository is recorded there so no
 skill is ever repeated.
 
-| Day | Date | Skill | Repository |
-|-----|------|-------|------------|
-| 001 | 2026-12-22 | Evidence-First Research | This repo |
-| 002 | 2026-12-23 | Repro-First Debugging | [agent-skill-repro-first-debugging](https://github.com/baron23324458/agent-skill-repro-first-debugging) |
-| 003 | 2026-12-24 | Audience-First Drafting | [agent-skill-audience-first-drafting](https://github.com/baron23324458/agent-skill-audience-first-drafting) |
-| 004 | 2026-12-27 | Schema-First Data Cleaning | [agent-skill-schema-first-data-cleaning](https://github.com/baron23324458/agent-skill-schema-first-data-cleaning) |
+| Date | Skill | Repository |
+|------|-------|------------|
+| 2026-12-22 | Evidence-First Research | This repo |
+| 2026-12-23 | Repro-First Debugging | [agent-skill-repro-first-debugging](https://github.com/baron23324458/agent-skill-repro-first-debugging) |
+| 2026-12-24 | Audience-First Drafting | [agent-skill-audience-first-drafting](https://github.com/baron23324458/agent-skill-audience-first-drafting) |
+| 2026-12-27 | Schema-First Data Cleaning | [agent-skill-schema-first-data-cleaning](https://github.com/baron23324458/agent-skill-schema-first-data-cleaning) |
 
 ## 🤝 Contributing
 
