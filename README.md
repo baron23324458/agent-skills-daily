@@ -70,6 +70,7 @@ skill is ever repeated.
 | 2026-12-23 | Repro-First Debugging | [agent-skill-repro-first-debugging](https://github.com/baron23324458/agent-skill-repro-first-debugging) |
 | 2026-12-24 | Audience-First Drafting | [agent-skill-audience-first-drafting](https://github.com/baron23324458/agent-skill-audience-first-drafting) |
 | 2026-12-27 | Schema-First Data Cleaning | [agent-skill-schema-first-data-cleaning](https://github.com/baron23324458/agent-skill-schema-first-data-cleaning) |
+| 2026-12-28 | Priority-First Task Triage | [agent-skill-priority-first-task-triage](https://github.com/baron23324458/agent-skill-priority-first-task-triage) |
 
 ## 🤝 Contributing
 
