@@ -34,7 +34,15 @@
       "category": "Data",
       "repository": "baron23324458/agent-skill-schema-first-data-cleaning",
       "purpose": "Clean messy tables by declaring the expected schema first, profiling what violates it, and applying logged, reversible fixes instead of silently coercing values."
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "priority-first-task-triage",
+      "name": "Priority-First Task Triage",
+      "category": "Productivity",
+      "repository": "baron23324458/agent-skill-priority-first-task-triage",
+      "purpose": "Turn an overloaded task list into a realistic day plan by ranking tasks on deadline, impact, and effort, time-boxing the few that matter, and explicitly deferring or dropping the rest instead of pretending everything fits."
     }
   ],
-  "total_skills": 4
+  "total_skills": 5
 }
