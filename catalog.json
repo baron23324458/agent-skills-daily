@@ -42,7 +42,15 @@
       "category": "Productivity",
       "repository": "baron23324458/agent-skill-priority-first-task-triage",
       "purpose": "Turn an overloaded task list into a realistic day plan by ranking tasks on deadline, impact, and effort, time-boxing the few that matter, and explicitly deferring or dropping the rest instead of pretending everything fits."
+    },
+    {
+      "date": "2026-12-29",
+      "slug": "assumption-first-clarification",
+      "name": "Assumption-First Clarification",
+      "category": "Communication",
+      "repository": "baron23324458/agent-skill-assumption-first-clarification",
+      "purpose": "Before acting on an ambiguous request, surface the hidden assumptions that would change the outcome, ask only the smallest set of clarifying questions that resolve them, and state the default you will use if there is no answer — instead of guessing silently or interrogating the user."
     }
   ],
-  "total_skills": 5
+  "total_skills": 6
 }
