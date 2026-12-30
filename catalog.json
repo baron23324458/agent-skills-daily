@@ -1,6 +1,6 @@
 {
   "owner": "baron23324458",
-  "rule": "Before publishing a daily skill, check every existing name, slug, category, and purpose in this registry. If the purpose overlaps an existing skill, choose a different skill. Each skill lives in its own repository; this file, in the agent-skills-daily repository, is the registry of the whole series.",
+  "rule": "Before publishing a daily skill, check every existing name, slug, category, and purpose in this registry. If the purpose overlaps an existing skill, choose a different skill. Each skill lives in its own repository.",
   "series": "One new repository + one new agent skill every day. No duplicates.",
   "skills": [
     {
@@ -33,7 +33,7 @@
       "name": "Schema-First Data Cleaning",
       "category": "Data",
       "repository": "baron23324458/agent-skill-schema-first-data-cleaning",
-      "purpose": "Clean messy tables by declaring the expected schema first, profiling what violates it, and applying logged, reversible fixes instead of silently coercing values."
+      "purpose": "Clean messy tables by declaring the expected schema first, profiling what violates it, and verifying every transformation with row counts and samples."
     },
     {
       "date": "2026-12-28",
@@ -41,7 +41,7 @@
       "name": "Priority-First Task Triage",
       "category": "Productivity",
       "repository": "baron23324458/agent-skill-priority-first-task-triage",
-      "purpose": "Turn an overloaded task list into a realistic day plan by ranking tasks on deadline, impact, and effort, time-boxing the few that matter, and explicitly deferring or dropping the rest instead of pretending everything fits."
+      "purpose": "Turn an overloaded task list into a realistic day plan by ranking tasks on deadline, impact, and effort, then protecting focus time for the top items."
     },
     {
       "date": "2026-12-29",
@@ -49,8 +49,16 @@
       "name": "Assumption-First Clarification",
       "category": "Communication",
       "repository": "baron23324458/agent-skill-assumption-first-clarification",
-      "purpose": "Before acting on an ambiguous request, surface the hidden assumptions that would change the outcome, ask only the smallest set of clarifying questions that resolve them, and state the default you will use if there is no answer — instead of guessing silently or interrogating the user."
+      "purpose": "Before acting on an ambiguous request, surface the hidden assumptions that would change the outcome, ask only the load-bearing questions, and state the defaults you will use."
+    },
+    {
+      "date": "2026-12-30",
+      "slug": "cashflow-first-budgeting",
+      "name": "Cashflow-First Budgeting",
+      "category": "Finance",
+      "repository": "baron23324458/agent-skill-cashflow-first-budgeting",
+      "purpose": "Build a personal or small-business budget from actual dated cash inflows and outflows first — mapping when money arrives and leaves, protecting a minimum buffer, and only then allocating what is safely spendable — instead of starting from monthly category wishes that ignore timing."
     }
   ],
-  "total_skills": 6
+  "total_skills": 7
 }
