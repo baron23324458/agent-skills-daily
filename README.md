@@ -72,6 +72,7 @@ skill is ever repeated.
 | 2026-12-27 | Schema-First Data Cleaning | [agent-skill-schema-first-data-cleaning](https://github.com/baron23324458/agent-skill-schema-first-data-cleaning) |
 | 2026-12-28 | Priority-First Task Triage | [agent-skill-priority-first-task-triage](https://github.com/baron23324458/agent-skill-priority-first-task-triage) |
 | 2026-12-29 | Assumption-First Clarification | [agent-skill-assumption-first-clarification](https://github.com/baron23324458/agent-skill-assumption-first-clarification) 
+| 2026-12-30 | Cashflow-First Budgeting | [agent-skill-cashflow-first-budgeting](https://github.com/baron23324458/agent-skill-cashflow-first-budgeting) |
 
 ## 🤝 Contributing
 
