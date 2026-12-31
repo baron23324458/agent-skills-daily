@@ -58,7 +58,15 @@
       "category": "Finance",
       "repository": "baron23324458/agent-skill-cashflow-first-budgeting",
       "purpose": "Build a personal or small-business budget from actual dated cash inflows and outflows first — mapping when money arrives and leaves, protecting a minimum buffer, and only then allocating what is safely spendable — instead of starting from monthly category wishes that ignore timing."
+    },
+    {
+      "date": "2026-12-31",
+      "slug": "snapshot-first-web-monitoring",
+      "name": "Snapshot-First Web Monitoring",
+      "category": "Web",
+      "repository": "baron23324458/agent-skill-snapshot-first-web-monitoring",
+      "purpose": "Detect meaningful changes on web pages by capturing a normalized snapshot baseline first, diffing later fetches against it, and reporting only material changes while ignoring timestamps, ads, counters, and other page noise."
     }
-  ],
-  "total_skills": 7
+      ],
+      "total_skills": 8
 }
