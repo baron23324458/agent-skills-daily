@@ -74,6 +74,7 @@ skill is ever repeated.
 | 2026-12-29 | Assumption-First Clarification | [agent-skill-assumption-first-clarification](https://github.com/baron23324458/agent-skill-assumption-first-clarification) 
 | 2026-12-30 | Cashflow-First Budgeting | [agent-skill-cashflow-first-budgeting](https://github.com/baron23324458/agent-skill-cashflow-first-budgeting) |
 | 2026-12-31 | Snapshot-First Web Monitoring | [agent-skill-snapshot-first-web-monitoring](https://github.com/baron23324458/agent-skill-snapshot-first-web-monitoring) |
+| 2027-01-01 | Dry-Run-First Automation | [agent-skill-dry-run-first-automation](https://github.com/baron23324458/agent-skill-dry-run-first-automation) 
 
 ## 🤝 Contributing
 
