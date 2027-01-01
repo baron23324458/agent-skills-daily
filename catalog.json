@@ -66,7 +66,15 @@
       "category": "Web",
       "repository": "baron23324458/agent-skill-snapshot-first-web-monitoring",
       "purpose": "Detect meaningful changes on web pages by capturing a normalized snapshot baseline first, diffing later fetches against it, and reporting only material changes while ignoring timestamps, ads, counters, and other page noise."
+    },
+    {
+      "date": "2027-01-01",
+      "slug": "dry-run-first-automation",
+      "name": "Dry-Run-First Automation",
+      "category": "Automation",
+      "repository": "baron23324458/agent-skill-dry-run-first-automation",
+      "purpose": "Design and run automations safely by proving them in dry-run mode first, making every step idempotent so re-runs never double-send, double-charge, or double-create, and verifying the real outcome from the receiving system's state."
     }
-      ],
-      "total_skills": 8
+  ],
+  "total_skills": 9
 }
